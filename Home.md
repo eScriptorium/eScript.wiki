@@ -1,6 +1,6 @@
 eScript is an app designed to provide a framework for handwriting recognition, especially of old documents. It is essentially digital palaeography, providing computing support to the task of transcribing old documents.
 
-It trains and then uses that trained neural network (from machine learning) to recognise individual characters that have been isolated from a document via an image-walking routine.
+It trains a machine learning neural network and then uses that trained network to recognise individual characters that have been isolated from a document via an image-walking routine.
 
 It provides end-to-end support for this process, from initial import of documents through to evaluation of results and output of digital characters.
 
