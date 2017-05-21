@@ -6,7 +6,7 @@ It provides end-to-end support for this process, from initial import of document
 
 Please see the website [eScriptorium](http://www.escriptorium.uk) for more details.
 
-Please also see the blog [eScriptorium Blog](http://escriptorium.wordpress.com) for background, up-to-date news and stories about the project.
+Please also see the blog [eScriptorium Blog](http://escriptoriumblog.wordpress.com) for background, up-to-date news and stories about the project.
 
 Although much development has been done, the process of making it available on GitHub has only just started.
 
